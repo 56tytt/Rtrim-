@@ -1,0 +1,10 @@
+[package]
+name = "Rtrim"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+owo-colors = "4"
+indicatif = "0.17"
+libc = "0.2"
